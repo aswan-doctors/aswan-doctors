@@ -987,6 +987,7 @@ $("copyLink").addEventListener("click",function(){
   else toast("انسخ اللينك اللي فوق يدويًا");
 });
 
+var qp=new URLSearchParams(location.search).get("q"); if(qp){state.q=qp; $("q").value=qp;}
 render();
 })();
 </script>
